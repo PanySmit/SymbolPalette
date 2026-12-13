@@ -3,6 +3,7 @@
 build/
 SymbolPalette.app
 SymbolPalette-*.zip
+SymbolPalette-*.dmg
 
 # macOS
 .DS_Store

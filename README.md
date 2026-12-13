@@ -25,11 +25,11 @@
 
 ## 安装
 
-### 方式一：下载预编译版本
+### 方式一：下载 DMG（推荐）
 
-1. 下载 `SymbolPalette-0.1.0.zip` 并解压，得到 `SymbolPalette.app`
-2. 拖进「应用程序」文件夹
-3. 首次打开如果被 Gatekeeper 拦截，右键点击 App →「打开」，或执行：
+1. 下载 `SymbolPalette-0.1.0.dmg`
+2. 双击打开，把 `SymbolPalette` 拖进 `Applications` 文件夹
+3. 首次打开如果被 Gatekeeper 拦截：右键点击 App →「打开」，或执行：
 
    ```bash
    xattr -dr com.apple.quarantine /Applications/SymbolPalette.app
@@ -39,7 +39,11 @@
 
 > 预编译版本使用 ad-hoc 签名，未做 Apple 公证，因此需要上述一步。
 
-### 方式二：从源码构建
+### 方式二：下载 ZIP
+
+解压 `SymbolPalette-0.1.0.zip` 得到 `SymbolPalette.app`，同样拖进 `Applications`。
+
+### 方式三：从源码构建
 
 只需要 Command Line Tools，不需要完整的 Xcode：
 
