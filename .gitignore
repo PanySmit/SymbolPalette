@@ -1,0 +1,12 @@
+# Build artifacts
+.build/
+build/
+SymbolPalette.app
+SymbolPalette-*.zip
+
+# macOS
+.DS_Store
+
+# Xcode
+*.xcodeproj/
+xcuserdata/
